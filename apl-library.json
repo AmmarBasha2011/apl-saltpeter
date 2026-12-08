@@ -1,0 +1,20 @@
+{
+  "name": "saltpeter",
+  "package": "saltpeter",
+  "version": "1.0.0",
+  "title": "مكتبة saltpeter — مكتبة saltpeter للغة APL للغة APL",
+  "description": "مكتبة saltpeter للغة APL. كلمات عربية للغة APL تلف حزمة saltpeter.",
+  "entry": "saltpeter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "saltpeter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "saltpeter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-saltpeter"
+}
