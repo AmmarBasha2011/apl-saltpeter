@@ -3,7 +3,7 @@
  "package": "saltpeter",
  "version": "1.0.0",
  "title": "مكتبة saltpeter للغة APL",
- "description": "مكتبة saltpeter للغة APL. كلمات عربية للغة APL تلف حزمة saltpeter.",
+ "description": "جدولة مهام دورية موزّعة بأسماء عربية: الأجهزة والواجهة.",
  "entry": "saltpeter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
